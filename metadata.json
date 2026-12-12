@@ -1,0 +1,6 @@
+{
+  "name": "Vértice Barbearia — Modelo Comercial Premium",
+  "description": "Modelo comercial personalizável para barbearias brasileiras com visual 3D futurista, planos Bronze, Prata e Ouro e agendamento direto pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

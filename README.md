@@ -1,11 +1,33 @@
-<div align="center">
+# Modelo Comercial Premium para Barbearia Brasileira
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Projeto em **React + TypeScript + Vite + Tailwind CSS v4**, pronto para personalizar para qualquer barbearia e publicar.
 
-  <h1>Built with AI Studio</h2>
+## Como rodar localmente
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+O servidor local abrirá em `http://localhost:3000`.
 
-</div>
+## Como gerar a versão de produção
+
+```bash
+npm run build
+```
+
+Os arquivos otimizados serão gerados na pasta `dist/`.
+
+## Onde editar os dados da barbearia
+
+Abra o arquivo **`src/config/barbershopConfig.ts`** para alterar em um único lugar:
+
+- Nome da barbearia, cidade e textos principais
+- Número de WhatsApp (`whatsappNumber`, formato `55 + DDD + número`)
+- Planos **Bronze**, **Prata** e **Ouro** e serviços avulsos
+- Fotos e descrições da galeria de cortes
+- Equipe de barbeiros e mensagens individuais
+- Horários de funcionamento, endereço e link do Google Maps
+- Avaliações reais (vazio por padrão — adicione apenas depoimentos reais)
+- `isDemoMode: false` para remover os avisos de dados demonstrativos ao publicar
